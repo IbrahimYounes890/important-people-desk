@@ -1,14 +1,13 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Rubik+Spray+Paint&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Henny+Penny&family=Rubik+Spray+Paint&display=swap');
 
 * {
     box-sizing: border-box;
 }
 
 body {
-  background-color: #63A46C;
-  font-family: "Chewy", serif;
+  background-color: #d5f2e3;
+  font-family: "Henny Penny", serif;
   text-align: center;
   margin: 0;
   padding: 6px 20px 6px 170px;
@@ -17,7 +16,7 @@ body {
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
-  color: #FCF7FF;
+  color: #003e1f;
   text-align: center;
 }
 
@@ -34,7 +33,7 @@ aside {
     height: 100vh;
     background: #233329;
     color: #FCF7FF;
-    border-right: 4px solid #FCF7FF;
+    border-right: 4px solid #ef233b9f;
     padding: 24px 14px;
     text-align: left;
 }
@@ -71,7 +70,7 @@ section {
     width: 100%;
     height: 100%;
     padding-top: 24px;
-    background-color: #644413;
+    background-color: #4a320d;
     background-image: url("https://www.transparenttextures.com/patterns/dark-wood.png");
     border: 7px solid #6A7152;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
@@ -82,8 +81,8 @@ section {
     width: 170px;
     height: 205px;
     margin: 0 auto;
-    background-color: #fff0c2;
-    border-left: 6px solid #976123;
+    background-color: #ffffff;
+    border-left: 6px solid #d90429;
     padding: 34px 16px 20px 22px;
     transform: rotate(-3deg);
     box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
@@ -191,4 +190,34 @@ figcaption {
 
 #left-drawer:hover {
     transform:translateX(-80px)
+}
+
+#right-drawer {
+    right: -24px;
+    top: 25px;
+    width: 100 px;
+    height: 210px;
+}
+
+#right-drawer:hover {
+    transform:translateX(400px)
+}
+
+#bottom-drawer {
+    bottom: -24px;
+    left: 50px;
+    width: 300px;
+    padding-top: 30px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(135px)
+}
+
+footer {
+    margin-top: 100px;
+    padding: 6px 0;
+    background-color: #233329;
+    color: #FCF7FF;
+    border-top: 4px solid #ef233b9f;
 }
